@@ -30,7 +30,11 @@ export default function Team() {
       </CenteredLayout>
       <CenteredLayout color="foam">
         <OfficerBio
-          image="https://outspoken-rit.github.io/website/cglink.me/2d1/d879c73a3fd5239b5f687849c78c93896440dbc23e2e35878b8f31a8869c1ce3d" 
+          image="https://cglink.me/2d1/d5c45fab9a16c3c9289fc147e80c9edc76813cceac5415ec9ffb2b98a6cfda51c"import profile from './pictures/emily-lu.jpg'
+
+export default function Page(team) {
+  return <Image src={team.image} />
+} 
           name="Emily Lu"
           position="President"
           pronouns="She/Her"
