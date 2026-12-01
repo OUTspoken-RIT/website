@@ -30,11 +30,7 @@ export default function Team() {
       </CenteredLayout>
       <CenteredLayout color="foam">
         <OfficerBio
-          image="https://cglink.me/2d1/d5c45fab9a16c3c9289fc147e80c9edc76813cceac5415ec9ffb2b98a6cfda51c"import profile from './pictures/emily-lu.jpg'
-
-export default function Page(team) {
-  return <Image src={team.image} />
-} 
+          image="https://campusgroups.rit.edu/upload/rit/2026/s3_image_upload/Lu_Emily_Headshot.jpg"
           name="Emily Lu"
           position="President"
           pronouns="She/Her"
