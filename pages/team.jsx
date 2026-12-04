@@ -30,7 +30,7 @@ export default function Team() {
       </CenteredLayout>
       <CenteredLayout color="foam">
         <OfficerBio
-          image="https://campusgroups.rit.edu/upload/rit/2026/s3_image_upload/Lu_Emily_Headshot.jpg"
+          image="../ Website 2026-2027/Lu_Emily_Headshot.jpg"
           name="Emily Lu"
           position="President"
           pronouns="She/Her"
@@ -44,7 +44,7 @@ export default function Team() {
           {/* <OfficerWorkingOn>I'm excited to work on ...</OfficerWorkingOn> */}
         </OfficerBio>
         <OfficerBio
-          image="https://outspoken-rit.github.io/website/cglink.me/2d1/d5c45fab9a16c3c9289fc147e80c9edc76813cceac5415ec9ffb2b98a6cfda51c"
+          image="../ Website 2026-2027/Caloh_Ananda_Headshot.jpg"
           name="Ananda Caloh"
           position="Vice President"
           pronouns="He/They"
@@ -58,7 +58,7 @@ export default function Team() {
           {/* <OfficerWorkingOn>I'm excited to work on ...</OfficerWorkingOn> */}
         </OfficerBio>
         <OfficerBio
-          image="https://cglink.me/2d1/d52b237a4e5420f5aaca190af5c2d274787bdab51bb022468a497b1a625be8b2"
+          image="../ Website 2026-2027/Martin_Natalie_Headshot.jpg"
           name="Natalie Martin"
           position="Director of Finance"
           pronouns="Any/All"
@@ -71,7 +71,7 @@ export default function Team() {
           {/* <OfficerWorkingOn></OfficerWorkingOn> */}
         </OfficerBio>
         <OfficerBio
-          image="https://cglink.me/2d1/da57d051328d4b3fcef7cd33f6155a861837427b30bc4d63e75e40a32070ade3f"
+          image="../ Website 2026-2027/Santiago_Anais_Headshot.jpg"
           name="Anais Santiago"
           position="Director of Marketing"
           pronouns="She/He/They"
@@ -84,7 +84,7 @@ export default function Team() {
           {/* <OfficerWorkingOn>I'm excited to work on ...</OfficerWorkingOn> */}
         </OfficerBio>
        <OfficerBio
-          image="https://cglink.me/2d1/de4782cc175b5f0fef55ae8ba40af3f61754b673dea477c2f72d399a17fcbab68"
+          image="../ Website 2026-2027/Schewe_Harvest_Headshot.jpg"
           name="Harvest Schewe"
           position="Director of Internal Affairs"
           pronouns="They/She"
@@ -98,7 +98,7 @@ export default function Team() {
           {/* <OfficerWorkingOn>I'm excited to work on ...</OfficerWorkingOn> */}
         </OfficerBio>
        <OfficerBio
-          image="https://cglink.me/2d1/d43286c576d24908416bbd9f484599c3c4cd384c287e47422cd2a4f5132d685b6"
+          image="../ Website 2026-2027/Farquharson_Jada_Headshot.jpg"
           name="Jada Farquharson"
           position="Director of Programming"
           pronouns="She/Her"
@@ -112,7 +112,7 @@ export default function Team() {
           {/* <OfficerWorkingOn>I'm excited to work on ...</OfficerWorkingOn> */}
         </OfficerBio>
         <OfficerBio
-          image="https://cglink.me/2d1/d5bab5d44f7ed8c1ac7ecfbf5c610d21545d7ac7880c01f123d6db7229bd458d"
+          image="../ Website 2026-2027/Verive-Cain_Josie_Headshot.jpg"
           name="Josie Verive-Cain"
           position="Director of Programming"
           pronouns="Any/All"
