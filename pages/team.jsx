@@ -30,7 +30,7 @@ export default function Team() {
       </CenteredLayout>
       <CenteredLayout color="foam">
         <OfficerBio
-          image="https://outspoken-rit.github.io/website/Lu_Emily_Headshot.jpg"
+          src="https://outspoken-rit.github.io/website/Lu_Emily_Headshot.jpg"
           name="Emily Lu"
           position="President"
           pronouns="She/Her"
