@@ -69,7 +69,7 @@ export default function Team() {
           officeHours="Tue: 11-12pm, 5-7PM Thurs: 11-12PM"
         >
           <OfficerMajor>4th Year - Medical Illustration</OfficerMajor>
-          <OfficerFunFact>"If I was a dessert I would be an olive oil cake!" </OfficerFunFact>
+          <OfficerFunFact>If I was a dessert I would be an olive oil cake! </OfficerFunFact>
           {/* <OfficerWorkingOn></OfficerWorkingOn> */}
         </OfficerBio>
         <OfficerBio
