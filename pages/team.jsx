@@ -30,7 +30,9 @@ export default function Team() {
       </CenteredLayout>
       <CenteredLayout color="foam">
         <OfficerBio
-          src="https://cglink.me/2d1/d55bb2b78a2c81e891578ace157f5df6d46a4ab252fb57f09713a846673c89bac"
+          import profile from './Lu_Emily_Headshot.jpg'
+          export default function Page(team.jsx) {
+          return <Image src={profile} /> }
           name="Emily Lu"
           position="President"
           pronouns="She/Her"
