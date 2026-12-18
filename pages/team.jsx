@@ -40,7 +40,7 @@ export default function Team() {
           // officeHoursUrl="https://rit.zoom.us/j/95076270332"
         >
           <OfficerMajor>2nd Year - Graphic Design BFA</OfficerMajor>
-          <OfficerFunFact>My favorite movie! The Half of It</OfficerFunFact>
+          <OfficerFunFact>My favorite movie is The Half of It!</OfficerFunFact>
           {/* <OfficerWorkingOn>I'm excited to work on ...</OfficerWorkingOn> */}
         </OfficerBio>
         <OfficerBio
